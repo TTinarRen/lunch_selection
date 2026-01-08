@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "San Francisco",
+    "budget": "$15",
+    "mood": "light",
+    "preference": "high protein"
+  },
+  "timestamp": "20260107_215900",
+  "result": "For a light yet high-protein lunch today, I recommend a **Spicy Tuna Poke Bowl**.\n\nIt's a fantastic choice because it's packed with lean protein, incredibly fresh, and you can customize it for a light feel by choosing a mixed green or zucchini noodle base with plenty of crunchy veggies. It's often delivered quickly and you can typically build a delicious bowl for under $15."
+}

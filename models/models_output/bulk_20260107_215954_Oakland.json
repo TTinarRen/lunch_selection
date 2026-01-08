@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "Oakland",
+    "budget": "$10",
+    "mood": "high energy",
+    "preference": "vegetarian"
+  },
+  "timestamp": "20260107_215954",
+  "result": "For your high-energy vegetarian lunch in Oakland:\n\n**Recommended Dish:** Vegetarian Burrito Bowl from Chipotle.\n\n**Why it's a good choice:** Load it up with rice, black beans, fajita veggies, and your favorite salsa for a filling, high-energy boost that's quick to deliver and easily stays under $10!"
+}

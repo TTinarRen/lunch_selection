@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "San Francisco",
+    "budget": "$10",
+    "mood": "refreshing",
+    "preference": "vegan"
+  },
+  "timestamp": "20260107_215708",
+  "result": "For a refreshing, vegan lunch under $10, go for the **Tofu & Veggie Fresh Spring Rolls** from a local Vietnamese spot.\n\n**Why it's a good choice:** These rolls are packed with crisp veggies, fresh herbs, and vermicelli, making them incredibly light and refreshing. They’re a perfect vegan option that’s satisfying without being heavy, and two generous rolls usually cost well under $10 for a delightful delivery lunch."
+}

@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "Milpitas",
+    "budget": "20",
+    "mood": "light",
+    "preference": "no"
+  },
+  "timestamp": "20260107_203615",
+  "result": "Try a **Fresh Salmon Poke Bowl**. It's light, customizable, healthy, and quick for a delightful Milpitas lunch!"
+}

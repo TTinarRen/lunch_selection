@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "San Francisco",
+    "budget": "$12",
+    "mood": "light",
+    "preference": "no pork"
+  },
+  "timestamp": "20260107_215652",
+  "result": "For a light lunch today: grab a **Classic Falafel Wrap**.\n\nIt's the perfect choice for a light yet satisfying meal, packed with fresh veggies, crispy falafel, and creamy tahini sauce. Plus, it’s usually quick for delivery and very wallet-friendly, keeping you well under $12."
+}

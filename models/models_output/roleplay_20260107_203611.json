@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "roleplay.txt",
+  "context": {
+    "location": "Milpitas",
+    "budget": "20",
+    "mood": "light",
+    "preference": "no"
+  },
+  "timestamp": "20260107_203611",
+  "result": "Feeling hungry? Try the Santa Fe Chicken Salad from Greens & Grains — it’s $14 on Postmates, usually arrives quickly and fresh, and it's super filling without being too heavy."
+}

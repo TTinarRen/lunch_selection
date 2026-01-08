@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "Palo Alto",
+    "budget": "$18",
+    "mood": "comforting",
+    "preference": "vegetarian"
+  },
+  "timestamp": "20260107_215657",
+  "result": "For a comforting vegetarian lunch today, I recommend the **Chana Masala with Basmati Rice** from your local Indian restaurant. It's a warm, flavorful, and incredibly satisfying chickpea curry that's perfect for a comforting mood, hearty yet healthy, and delivers quickly, typically well under $18."
+}

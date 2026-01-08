@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "Mountain View",
+    "budget": "$10",
+    "mood": "refreshing",
+    "preference": "low carb"
+  },
+  "timestamp": "20260107_215919",
+  "result": "How about a **Chicken Salad Bowl**?\n\nIt's packed with crisp greens, grilled chicken, and vibrant salsa, making it super refreshing and perfectly low-carb for under $10. Plus, it's a quick and easy delivery option!"
+}

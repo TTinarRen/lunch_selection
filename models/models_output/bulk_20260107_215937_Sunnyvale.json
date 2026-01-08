@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "Sunnyvale",
+    "budget": "$18",
+    "mood": "spicy",
+    "preference": "vegan"
+  },
+  "timestamp": "20260107_215937",
+  "result": "For a spicy and satisfying vegan lunch today, I recommend a **Vegan Green Curry with Tofu and Vegetables**.\n\nIt's perfect for a flavorful kick, packed with fresh ingredients and protein, and typically arrives quickly for a satisfying meal, usually under $16."
+}

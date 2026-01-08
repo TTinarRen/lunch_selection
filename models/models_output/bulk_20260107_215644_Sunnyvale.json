@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "Sunnyvale",
+    "budget": "$10",
+    "mood": "refreshing",
+    "preference": "vegetarian"
+  },
+  "timestamp": "20260107_215644",
+  "result": "How about a **Refreshing Mediterranean Quinoa Salad**?\n\nIt's packed with crisp cucumbers, juicy tomatoes, olives, and protein-rich quinoa, all tossed in a light lemon-herb dressing. It's perfectly refreshing, super healthy, and often available for quick delivery in Sunnyvale, usually falling right under $10!"
+}

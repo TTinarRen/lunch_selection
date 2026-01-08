@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "milpitas",
+    "budget": "20",
+    "mood": "comforting",
+    "preference": "beef"
+  },
+  "timestamp": "20260107_203253",
+  "result": "For comforting beef, try a Rare Steak Pho. It's warm, flavorful, and incredibly satisfying for lunch."
+}

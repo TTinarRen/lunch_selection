@@ -1,0 +1,12 @@
+{
+  "model": "gemini-2.5-flash",
+  "prompt_file": "instruction.txt",
+  "context": {
+    "location": "Sunnyvale",
+    "budget": "$15",
+    "mood": "comforting",
+    "preference": "high protein"
+  },
+  "timestamp": "20260107_215722",
+  "result": "For a comforting, high-protein lunch today, go for a **Chicken Burrito Bowl**.\n\nIt's a perfect choice because it's warm, very filling with lean protein and all your favorite toppings, and easy to customize for a truly satisfying meal. Most options are under $15 and widely available for fast delivery in Sunnyvale!"
+}
