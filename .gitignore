@@ -1,1 +1,12 @@
 .github/instructions/wmt-copilot.instructions.md
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.env
+.env
+venv/
+*.log
+
+# Gemini Prompt Test
+prompt_tests/results/
